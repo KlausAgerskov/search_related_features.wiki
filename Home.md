@@ -8,7 +8,7 @@ with OAuth2 on an ArcGIS Enterprise portal work without handling tokens by
 hand. Attachments on the layer itself and on related tables are found
 automatically.
 
-<!-- Screenshot: the panel next to the map, with marked features -->
+<img width="1155" height="521" alt="image" src="https://github.com/user-attachments/assets/e2be0d0a-9881-45b6-89fe-5baaac9778c8" />
 
 **Contents**
 
@@ -62,7 +62,7 @@ panel and *Copy HTML template*.
 
 ## The picture panel
 
-<!-- Screenshot: the panel with the batch bar visible -->
+<img width="514" height="517" alt="image" src="https://github.com/user-attachments/assets/65eaaf7c-971a-46a7-aa44-3e7552aad06a" />
 
 ### Which pictures are shown
 
