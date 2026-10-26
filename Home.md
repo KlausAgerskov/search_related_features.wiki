@@ -195,7 +195,7 @@ automatically.
 
 **From a zip file**
 
-1. Download the zip from the [[releases page](https://github.com/CHANGE-ME/esri-picture-function/releases)](https://github.com/CHANGE-ME/esri-picture-function/releases).
+1. Download the zip from the [[releases page](https://github.com/KlausAgerskov/esri-picture-function/releases)](https://github.com/CHANGE-ME/esri-picture-function/releases).
 2. *Plugins → Manage and Install Plugins → Install from ZIP*.
 
 After installation the plugin adds a toolbar with two buttons: the picture
@@ -449,7 +449,7 @@ More details are in the QGIS message log, under the **Esri Pictures** tab
 ## Reporting issues and contributing
 
 Report bugs and suggestions in the
-[[issue tracker](https://github.com/CHANGE-ME/esri-picture-function/issues)](https://github.com/CHANGE-ME/esri-picture-function/issues).
+[[issue tracker](https://github.com/KlausAgerskov/esri-picture-function/issues)](https://github.com/KlausAgerskov/esri-picture-function/issues).
 Please include:
 
 - your QGIS version and operating system,
